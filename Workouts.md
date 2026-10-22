@@ -6,6 +6,8 @@ Every way of training saves the same kind of workout, so your history, graphs an
 
 Start one exercise from Train › Quick start. For reps, the app can count out loud with the count sound. For holds, it times each set. Between sets it counts down your rest.
 
+In auto mode a set ends by itself when it reaches its target, in single exercises and programs alike. To end a set earlier, tap Complete: the set pauses and the app asks for the value to save, as it does in manual mode. Cancel to carry on with the set.
+
 ## Programs
 
 A program is a list of exercises with their sets, run in order. Create one in Library › Programs. While it runs, the overview lets you jump to another exercise, redo a set or skip one.
@@ -32,7 +34,7 @@ Graphs, bests and progressions follow the corrected workout. Tapping a single se
 
 ## If the app is closed during a workout
 
-Timers keep running in a notification. If the app is stopped anyway, Today offers to continue where you left off.
+Timers keep running in a notification. It shows where you are: the exercise or routine, the set or round, the reps counted against your goal, and the time left of a rest, a hold or a countdown, with a bar for how much of the workout is done. It updates quietly in place, without new alerts. If the app is stopped anyway, Today offers to continue where you left off.
 
 ## Sounds and vibration
 

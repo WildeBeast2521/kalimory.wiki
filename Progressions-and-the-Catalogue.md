@@ -2,7 +2,7 @@
 
 ## The catalogue
 
-Library › Exercise catalogue holds 157 steps in 29 chains. A chain goes from an easier step to a harder one: for example, the Push-up chain starts at the wall push-up and ends at the one-arm push-up.
+Library › Exercise catalogue holds 325 steps in 54 chains. A chain goes from an easier step to a harder one: for example, the Push-up chain starts at the wall push-up and ends at the one-arm push-up.
 
 The chains cover pushing, pulling, dips, rows, squats, lunges, calves, hips and back extensions, core, rotation and side core, grip, explosive work and conditioning; skills such as the handstand, L-sit, muscle-up, front lever, back lever, planche, human flag, back bridge and rings; and lower body, shoulder and wrist mobility.
 
@@ -21,7 +21,7 @@ Nothing is locked. You can add and train any step at any time.
 
 ## Progressions
 
-When a step from a chain is in your library, you follow that chain. Progress › Progressions shows, for each chain you follow:
+When a step from a chain is in your library, you follow that chain. Climb shows, for each chain you follow, a row of rungs, one per step:
 
 - the step you are working on, and how close your latest session came to its move-on standard;
 - "Ready for the next step" once a session met the standard;
@@ -33,7 +33,7 @@ To stop following a chain, open it in the catalogue and turn off "Follow this pr
 
 ## Your climb
 
-On a chain's page, each step you have trained shows when you started it, and when you first met its standard. The dates come from your saved workouts.
+On a chain's page, the hardest step you have trained is marked "You are here", and each step you have trained shows when you started it, and when you first met its standard. The dates come from your saved workouts.
 
 Above the steps, a chart shows your climb: the highest step you had started on each date, from your first session to today, with a mark wherever you started a step or first met its standard.
 
